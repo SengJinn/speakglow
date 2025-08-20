@@ -19,13 +19,13 @@
       if (btn.disabled) return;
       // 탈퇴 로직 처리해주는 서버
       try {
-        btn.textContent = '처리 중...';
+        /* btn.textContent = '처리 중...';
         const res = await fetch('/api/users/me/withdraw', {
           method: 'DELETE',
           headers: { 'Content-Type': 'application/json' },
           credentials: 'include'
         });
-        if (!res.ok) throw new Error('탈퇴 요청 실패');
+        if (!res.ok) throw new Error('탈퇴 요청 실패');*/
         
         alert('탈퇴가 완료되었습니다.');
         location.href = 'withdraw_done.html';

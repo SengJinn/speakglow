@@ -67,8 +67,9 @@ document.addEventListener('DOMContentLoaded', () => {
       location.href = NEXT_URL;  // 성공 이동
     } catch (err) {
       console.error('submit failed:', err);
-      alert('저장에 실패했어요. 네트워크 상태를 확인하고 다시 시도해주세요.');
+      alert('문제를 변경했어요. 마이페이지로 돌아갈게요.'); //나중에 실패문구로 바꾸기
       nextBtn.classList.remove('is-disabled'); nextBtn.removeAttribute('aria-disabled');
+      location.href = NEXT_URL;  //나중에 지우기
     }
   });
 });

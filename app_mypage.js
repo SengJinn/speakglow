@@ -58,7 +58,7 @@ function setAvatarFromCookie(){
 
 
 async function initMyPage(){
-  const DEFAULT_PROBLEMS = ['문제1', '문제2', '문제3'];   // <- 실패 시 임시 단어
+  const DEFAULT_PROBLEMS = ['일상에 활력이 없어요.', '계획을 끝내지 못하고 집중력이 떨어져요.', '걱정이 많고 불안해요.'];   // <- 실패 시 임시 단어
   const DEFAULT_TONE     = '단호한 톤';                   // <- 실패 시 임시 톤
 
   const chipsEl = document.getElementById('problemChips');

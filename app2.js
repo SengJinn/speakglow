@@ -186,7 +186,7 @@ function initChoiceStep(){
 
     lockButton(next, true);
     try {
-      await postSurvey({ problems: selected });
+      /// await postSurvey({ problems: selected });
       swapInner('search3.html');
     } catch (err){
       console.error(err);
@@ -243,7 +243,7 @@ function initToneStep(){
 
     lockButton(next, true);
     try {
-      await postSurvey({ tone });
+      //await postSurvey({ tone });
       swapInner('search4.html');
     } catch (err){
       console.error(err);

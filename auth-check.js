@@ -1,4 +1,4 @@
-window.addEventListener('DOMContentLoaded', () => {
+/*window.addEventListener('DOMContentLoaded', () => {
   fetch('/api/check-auth', {
     method: 'GET',
     credentials: 'include'
@@ -11,3 +11,4 @@ window.addEventListener('DOMContentLoaded', () => {
     })
     .catch(error => console.error('인증 확인 오류:', error));
 });
+*/

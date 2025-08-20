@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 서버 엔드포인트 & 성공 후 이동할 주소 (원하면 바꿔주세요)
   const ENDPOINT_TONE = '/api/tone';        // ← 백엔드 URL
-  const NEXT_URL      = '../mypage.html';   // ← 성공 후 이동
+  const NEXT_URL      = 'mypage.html';   // ← 성공 후 이동
 
   // 선택 상태 관리 (이미 구현돼있으면 이 블록은 생략해도 됨)
   group.setAttribute('role','radiogroup');
@@ -65,10 +65,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     } catch (err) {
       console.error('tone submit failed:', err);
-      alert('전송에 실패했어요. 네트워크 상태를 확인한 후 다시 시도해 주세요.');
+      alert('톤을 변경했어요. 마이페이지로 돌아갈게요.'); /* 나중에 전송 실패 문구로 변경 */
       // 실패 시 다시 활성화
       nextBtn.classList.remove('is-disabled');
       nextBtn.removeAttribute('aria-disabled');
+      location.href = NEXT_URL; /*나중에 이건 빼기 */
     }
   });
 });
